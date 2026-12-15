@@ -57,7 +57,7 @@ A full **Human Resource Management System** for small and mid-sized companies in
 ![Inertia](https://img.shields.io/badge/Inertia.js-9553E9?style=flat)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-191_passing-2ea44f?style=flat)
+![Tests](https://img.shields.io/badge/tests-206_passing-2ea44f?style=flat)
 
 **▶️ Demo videos** (click a preview to watch):
 
@@ -66,6 +66,9 @@ A full **Human Resource Management System** for small and mid-sized companies in
 <td align="center" width="33%"><a href="assets/hrms/hrms-walkthrough.mp4"><img src="assets/hrms/walkthrough.gif" alt="HRMS full walkthrough" width="100%"></a><br><b>Full Walkthrough</b><br><sub>Login, roles, employees, biometric punch-in, shifts, India & UAE payslips</sub></td>
 <td align="center" width="33%"><a href="assets/hrms/hrms-shifts-and-payroll.mp4"><img src="assets/hrms/shifts.gif" alt="Shifts and payroll" width="100%"></a><br><b>Shifts & Payroll</b><br><sub>Assigning people to shifts, night shifts, rotations, and how shifts affect pay</sub></td>
 <td align="center" width="33%"><a href="assets/hrms/hrms-leave-and-approvals.mp4"><img src="assets/hrms/leave.gif" alt="Leave and approvals" width="100%"></a><br><b>Leave & Approvals</b><br><sub>Applying for leave and the department head → HR approval chain</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="assets/hrms/hrms-documents.mp4"><img src="assets/hrms/documents.gif" alt="Documents and verification" width="100%"></a><br><b>Documents & Verification</b><br><sub>Employee uploads, HR preview and verify / reject, expiry reminders</sub></td>
 </tr>
 </table>
 
@@ -78,10 +81,11 @@ A full **Human Resource Management System** for small and mid-sized companies in
 | 🔄 **Shifts & Rosters** | Day, night and overnight shifts (22:00 → 06:00 counts as one day), rotating crews, team default shifts, *My Schedule* for employees |
 | 🖐️ **Biometric Machines** | ZKTeco / eSSL ADMS push protocol, any number of machines, approval of new devices, a time zone per machine, duplicate-safe punches |
 | 🌴 **Leave** | Multi-stage approval, balances that can't be overspent under concurrent requests, half days, holidays, comp-off for holiday work |
+| 📁 **Documents** | India / UAE checklists, HR review with preview, renewals with history, expiry email reminders, private storage or S3 |
 | 💰 **Payroll** | India (EPF, EPS, ESI, Professional Tax, TDS) and UAE (GPSSA), loss-of-pay from attendance, payslips |
 | 📊 **Reports** | Attendance register, late & absence, leave balance, salary register with bank sheet, employee master; CSV export; a fixed number of database queries however large the company |
 
-**Engineering focus:** time zones done right (stored in UTC, judged on the shift's own clock), no N+1 queries in reports, leave balances safe under concurrent requests, secure password resets, and **191 automated tests** run on both SQLite and MySQL.
+**Engineering focus:** time zones done right (stored in UTC, judged on the shift's own clock), no N+1 queries in reports, leave balances safe under concurrent requests, secure password resets, and **206 automated tests** run on both SQLite and MySQL.
 
 > 🔒 The source code is in a private repository. Happy to walk through it in an interview; [contact me](https://linkedin.com/in/vijay-t-65300518a).
 
