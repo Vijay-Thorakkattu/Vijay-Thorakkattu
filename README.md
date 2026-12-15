@@ -1,12 +1,12 @@
 <h1 align="center">Hi 👋, I'm Vijay T</h1>
-<h3 align="center">Laravel / PHP Backend Developer | 4 Years Experience | Kerala, India</h3>
+<h3 align="center">Laravel / PHP Backend Developer | 4.5 Years Experience | Kerala, India</h3>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently working at **Direct Axis Solutions Pvt Ltd** (UL Cyberpark, Kozhikode)
-- 🛠️ Nearly **4 years of experience** building web apps, REST APIs & ERP systems
+- 🔭 Currently working at **Getlead Analytics** (Cyberpark, Kozhikode)
+- 🛠️ **4.5 years of experience** building web apps, REST APIs & ERP systems
 - 🌱 Currently learning **React.js** and exploring **System Design**
 - 💬 Ask me about **Laravel, PHP, MySQL, REST APIs**
 - 📫 Reach me at **vijayvly8@gmail.com**
