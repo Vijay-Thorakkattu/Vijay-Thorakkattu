@@ -7,7 +7,9 @@
 
 - 🔭 Currently working at **Getlead Analytics** (Cyberpark, Kozhikode)
 - 🛠️ **4.5 years of experience** building web apps, REST APIs & ERP systems
-- 🌱 Currently learning **React.js** and exploring **System Design**
+- ⚛️ **1 year of experience** with **React.js + Inertia.js** for modern Laravel front-ends
+- 🤖 Working with **Claude AI** (Claude Code) to design, build and test features faster
+- 🌱 Exploring **System Design**
 - 💬 Ask me about **Laravel, PHP, MySQL, REST APIs**
 - 📫 Reach me at **vijayvly8@gmail.com**
 - 🔗 [LinkedIn](https://linkedin.com/in/vijay-t-65300518a)
@@ -64,6 +66,8 @@ A full **Human Resource Management System** for small and mid-sized companies in
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white)
+![Claude AI](https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
