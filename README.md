@@ -16,6 +16,38 @@
 
 ---
 
+### 💼 Work Experience
+
+**Laravel Developer · [Getlead Analytics Pvt Ltd](https://www.getleadcrm.com)** · *May 2026 – Present* · Kerala, India
+<br><sub>Getlead CRM: a live SaaS CRM for sales and marketing teams</sub>
+- Own production support and feature delivery for a multi-client SaaS CRM built on **Laravel, Inertia.js and React**
+- Find the root cause of production incidents in lead ingestion, tasks, **WhatsApp Business API** messaging and campaigns, using logs and **Grafana**
+- Maintain integrations (Interakt, WABIS, inbound lead webhooks) with retry logic and protection against duplicate deliveries
+- Deliver client-requested features end to end: requirements, design, build, review and deployment
+
+**Software Engineer · Direct Axis Solutions Pvt Ltd** · *May 2025 – May 2026* · UL Cyberpark, Kozhikode
+<br><sub>Acodax ERP, Acodax HRM and AxisPro ERP for UAE clients</sub>
+- Built HRM features: employee management and leave workflows (types, applications, approvals, balances) for multi-company setups
+- Designed dynamic ERP reports with Excel/PDF export and **cut load time by over 50%** through MySQL query and index tuning
+- Owned production support for ERP and HRM modules used by live UAE businesses; built the SmartPro document management system
+
+**Associate Laravel Developer · Toolyt** · *Jul 2024 – Mar 2025* · Bengaluru
+<br><sub>Sales enablement SaaS</sub>
+- Built **DALE** ([getdale.com](https://getdale.com)) from scratch as the only backend developer: a **multi-tenant SaaS** on Stancl Tenancy
+- Maintained REST APIs for pipeline management and activity tracking across web and mobile
+
+**Laravel Developer · Aventus Informatics** · *Sep 2023 – Jun 2024* · Infopark, Koratty
+<br><sub>Xcruit.com recruitment platform</sub>
+- Built job posting, CV parsing (JSON/XML) and bulk candidate management for thousands of active users
+- **Reduced reported bugs by over 30%** through systematic QA and query optimisation
+
+**PHP Laravel Developer · Proventtus Global Services** · *May 2022 – Aug 2023* · Kochi
+<br><sub>Sabka job portal and Chessmii tournament platform</sub>
+- Owned Sabka's Empanelled Employer module end to end, with **Sanctum** role-based access for employers and candidates
+- Built tournament registration, wallet and transaction handling for Chessmii
+
+---
+
 ### 🎬 Featured Project: HRMS (HR & Payroll System)
 
 A full **Human Resource Management System** for small and mid-sized companies in **India 🇮🇳** and the **UAE 🇦🇪**, built end to end by me: employees, attendance, shifts, biometric punch machines, leave approvals, payroll and reports.
