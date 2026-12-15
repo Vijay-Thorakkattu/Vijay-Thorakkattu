@@ -69,6 +69,7 @@ A full **Human Resource Management System** for small and mid-sized companies in
 </tr>
 <tr>
 <td align="center" width="33%"><a href="assets/hrms/hrms-documents.mp4"><img src="assets/hrms/documents.gif" alt="Documents and verification" width="100%"></a><br><b>Documents & Verification</b><br><sub>Employee uploads, HR preview and verify / reject, expiry reminders</sub></td>
+<td align="center" width="33%"><a href="assets/hrms/hrms-shift-management.mp4"><img src="assets/hrms/shift-management.gif" alt="Shift management" width="100%"></a><br><b>Shift Management</b><br><sub>Create shifts, rotations, team defaults, roster, My Schedule, night shifts and missing punch-out fixes</sub></td>
 </tr>
 </table>
 
