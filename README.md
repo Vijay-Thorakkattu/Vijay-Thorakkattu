@@ -70,18 +70,6 @@ A full **Human Resource Management System** for small and mid-sized companies in
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Vijay-Thorakkattu&show_icons=true&theme=tokyonight" alt="Vijay's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vijay-Thorakkattu&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
 ### 🚀 What I Build
 
 - 🏢 **ERP Systems** — Cloud-based platforms for business automation
