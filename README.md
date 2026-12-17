@@ -1,6 +1,10 @@
 <h1 align="center">Hi 👋, I'm Vijay T</h1>
 <h3 align="center">Laravel / PHP Backend Developer | 4.5 Years Experience | Kerala, India</h3>
 
+<p align="center">
+  <b>🟢 Open to work:</b> <b>Senior Laravel Developer</b> or <b>Forward Deployed Engineer (FDE)</b> roles
+</p>
+
 ---
 
 ### 👨‍💻 About Me
@@ -11,6 +15,7 @@
 - 🤖 Working with **Claude AI** (Claude Code) to design, build and test features faster
 - 🌱 Exploring **System Design**
 - 💬 Ask me about **Laravel, PHP, MySQL, REST APIs**
+- 🎯 **Looking for:** a **Senior Laravel Developer** or **Forward Deployed Engineer (FDE)** role: building backend systems and working directly with clients to ship what they need
 - 📫 Reach me at **vijayvly8@gmail.com**
 - 🔗 [LinkedIn](https://linkedin.com/in/vijay-t-65300518a)
 
