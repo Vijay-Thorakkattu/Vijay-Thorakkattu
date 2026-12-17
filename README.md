@@ -57,7 +57,7 @@ A full **Human Resource Management System** for small and mid-sized companies in
 ![Inertia](https://img.shields.io/badge/Inertia.js-9553E9?style=flat)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-226_passing-2ea44f?style=flat)
+![Tests](https://img.shields.io/badge/tests-244_passing-2ea44f?style=flat)
 
 **▶️ Demo videos** (click a preview to watch):
 
@@ -75,6 +75,7 @@ A full **Human Resource Management System** for small and mid-sized companies in
 <tr>
 <td align="center" width="33%"><a href="assets/hrms/hrms-holidays-per-office.mp4"><img src="assets/hrms/holidays.gif" alt="Holidays per office" width="100%"></a><br><b>Holidays per Office</b><br><sub>India-only, UAE-only and all-office holidays: each person gets their own office's days off</sub></td>
 <td align="center" width="33%"><a href="assets/hrms/hrms-salary-to-payslip.mp4"><img src="assets/hrms/payslip.gif" alt="Salary to payslip" width="100%"></a><br><b>Salary → Payslip</b><br><sub>Salaries, monthly payroll per country, and the India (PF, PT, loss-of-pay) and UAE (AED) payslips</sub></td>
+<td align="center" width="33%"><a href="assets/hrms/hrms-assets-and-exit.mp4"><img src="assets/hrms/assets-exit.gif" alt="Assets and exit clearance" width="100%"></a><br><b>Assets & Exit Clearance</b><br><sub>Laptops and phones handed out and confirmed, then collected before anyone leaves: lost items charged, exit locked until all are back</sub></td>
 </tr>
 </table>
 
@@ -88,11 +89,12 @@ A full **Human Resource Management System** for small and mid-sized companies in
 | 🖐️ **Biometric Machines** | ZKTeco / eSSL ADMS push protocol, any number of machines, approval of new devices, a time zone per machine, duplicate-safe punches |
 | 🌴 **Leave** | Multi-stage approval, balances that can't be overspent under concurrent requests, half days, holidays, comp-off for holiday work |
 | 📁 **Documents** | India / UAE checklists, HR review with preview, renewals with history, expiry email reminders, private storage or S3 |
+| 💻 **Assets & Exit** | Asset register with photo and invoice (server or S3), one holder at a time with row locks, receipt confirmation, exit clearance that blocks until everything is back, recovery for lost items, leavers paid to their last day and signed out |
 | 💰 **Payroll** | India (EPF, EPS, ESI, Professional Tax, TDS) and UAE (GPSSA), rates editable in Settings, loss-of-pay from attendance, payslips |
 | 🌍 **Two offices** | Holidays per office (India / UAE / all), each person on their own shift's clock |
 | 📊 **Reports** | Attendance register, late & absence, leave balance, salary register with bank sheet, employee master; CSV export; a fixed number of database queries however large the company |
 
-**Engineering focus:** time zones done right (stored in UTC, judged on the shift's own clock), no N+1 queries in reports, leave balances safe under concurrent requests, secure password resets, and **226 automated tests** run on both SQLite and MySQL.
+**Engineering focus:** time zones done right (stored in UTC, judged on the shift's own clock), no N+1 queries in reports, leave balances safe under concurrent requests, secure password resets, and **244 automated tests** run on both SQLite and MySQL.
 
 > 🔒 The source code is in a private repository. Happy to walk through it in an interview; [contact me](https://linkedin.com/in/vijay-t-65300518a).
 
