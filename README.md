@@ -64,23 +64,32 @@ A full **Human Resource Management System** for small and mid-sized companies in
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-244_passing-2ea44f?style=flat)
 
-**▶️ Demo videos** (click a preview to watch):
+**▶️ Demo videos**, grouped by module (click a preview to watch):
 
 <table>
+<tr><th colspan="3" align="left">🚀 Start here: overview and holidays</th></tr>
 <tr>
 <td align="center" width="33%"><a href="assets/hrms/hrms-walkthrough.mp4"><img src="assets/hrms/walkthrough.gif" alt="HRMS full walkthrough" width="100%"></a><br><b>Full Walkthrough</b><br><sub>Login, roles, employees, biometric punch-in, shifts, India & UAE payslips</sub></td>
-<td align="center" width="33%"><a href="assets/hrms/hrms-shifts-and-payroll.mp4"><img src="assets/hrms/shifts.gif" alt="Shifts and payroll" width="100%"></a><br><b>Shifts & Payroll</b><br><sub>Assigning people to shifts, night shifts, rotations, and how shifts affect pay</sub></td>
-<td align="center" width="33%"><a href="assets/hrms/hrms-leave-and-approvals.mp4"><img src="assets/hrms/leave.gif" alt="Leave and approvals" width="100%"></a><br><b>Leave & Approvals</b><br><sub>Applying for leave and the department head → HR approval chain</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><a href="assets/hrms/hrms-documents.mp4"><img src="assets/hrms/documents.gif" alt="Documents and verification" width="100%"></a><br><b>Documents & Verification</b><br><sub>Employee uploads, HR preview and verify / reject, expiry reminders</sub></td>
-<td align="center" width="33%"><a href="assets/hrms/hrms-shift-management.mp4"><img src="assets/hrms/shift-management.gif" alt="Shift management" width="100%"></a><br><b>Shift Management</b><br><sub>Create shifts, rotations, team defaults, roster, My Schedule, night shifts and missing punch-out fixes</sub></td>
-<td align="center" width="33%"><a href="assets/hrms/hrms-company-payroll-rules.mp4"><img src="assets/hrms/payroll-rules.gif" alt="Company and payroll rules" width="100%"></a><br><b>Company & Payroll Rules</b><br><sub>Company settings, then PF, ESI, tax slabs (India) and GPSSA (UAE) edited from Settings</sub></td>
-</tr>
-<tr>
 <td align="center" width="33%"><a href="assets/hrms/hrms-holidays-per-office.mp4"><img src="assets/hrms/holidays.gif" alt="Holidays per office" width="100%"></a><br><b>Holidays per Office</b><br><sub>India-only, UAE-only and all-office holidays: each person gets their own office's days off</sub></td>
-<td align="center" width="33%"><a href="assets/hrms/hrms-salary-to-payslip.mp4"><img src="assets/hrms/payslip.gif" alt="Salary to payslip" width="100%"></a><br><b>Salary → Payslip</b><br><sub>Salaries, monthly payroll per country, and the India (PF, PT, loss-of-pay) and UAE (AED) payslips</sub></td>
+<td width="33%"></td>
+</tr>
+<tr><th colspan="3" align="left">⏱️ Attendance, shifts and biometric machines</th></tr>
+<tr>
+<td align="center" width="33%"><a href="assets/hrms/hrms-biometric-machines.mp4"><img src="assets/hrms/biometric.gif" alt="Biometric punch machines" width="100%"></a><br><b>Biometric Punch Machines</b><br><sub>Connect a ZKTeco / eSSL machine, approve it, link Biometric IDs: punches become attendance. Kochi and Dubai machines on their own clocks</sub></td>
+<td align="center" width="33%"><a href="assets/hrms/hrms-shift-management.mp4"><img src="assets/hrms/shift-management.gif" alt="Shift management" width="100%"></a><br><b>Shift Management</b><br><sub>Create shifts, rotations, team defaults, roster, My Schedule, night shifts and missing punch-out fixes</sub></td>
+<td align="center" width="33%"><a href="assets/hrms/hrms-shifts-and-payroll.mp4"><img src="assets/hrms/shifts.gif" alt="Shifts and payroll" width="100%"></a><br><b>Shifts & Payroll</b><br><sub>Assigning people to shifts, night shifts, rotations, and how shifts affect pay</sub></td>
+</tr>
+<tr><th colspan="3" align="left">🌴 Leave · 📁 Documents · 💻 Assets & Exit</th></tr>
+<tr>
+<td align="center" width="33%"><a href="assets/hrms/hrms-leave-and-approvals.mp4"><img src="assets/hrms/leave.gif" alt="Leave and approvals" width="100%"></a><br><b>Leave & Approvals</b><br><sub>Applying for leave and the department head → HR approval chain</sub></td>
+<td align="center" width="33%"><a href="assets/hrms/hrms-documents.mp4"><img src="assets/hrms/documents.gif" alt="Documents and verification" width="100%"></a><br><b>Documents & Verification</b><br><sub>Employee uploads, HR preview and verify / reject, expiry reminders</sub></td>
 <td align="center" width="33%"><a href="assets/hrms/hrms-assets-and-exit.mp4"><img src="assets/hrms/assets-exit.gif" alt="Assets and exit clearance" width="100%"></a><br><b>Assets & Exit Clearance</b><br><sub>Laptops and phones handed out and confirmed, then collected before anyone leaves: lost items charged, exit locked until all are back</sub></td>
+</tr>
+<tr><th colspan="3" align="left">💰 Payroll</th></tr>
+<tr>
+<td align="center" width="33%"><a href="assets/hrms/hrms-company-payroll-rules.mp4"><img src="assets/hrms/payroll-rules.gif" alt="Company and payroll rules" width="100%"></a><br><b>Company & Payroll Rules</b><br><sub>Company settings, then PF, ESI, tax slabs (India) and GPSSA (UAE) edited from Settings</sub></td>
+<td align="center" width="33%"><a href="assets/hrms/hrms-salary-to-payslip.mp4"><img src="assets/hrms/payslip.gif" alt="Salary to payslip" width="100%"></a><br><b>Salary → Payslip</b><br><sub>Salaries, monthly payroll per country, and the India (PF, PT, loss-of-pay) and UAE (AED) payslips</sub></td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -91,7 +100,7 @@ A full **Human Resource Management System** for small and mid-sized companies in
 | 👥 **Employees & Roles** | Departments, designations, reporting heads, custom roles and permissions; the menu adapts to each person's access |
 | ⏱️ **Attendance** | Check-in/out with office IP and GPS geofence limits, late and half-day rules, **missing punch-out detection** with guided HR correction |
 | 🔄 **Shifts & Rosters** | Day, night and overnight shifts (22:00 → 06:00 counts as one day), rotating crews, team default shifts, *My Schedule* for employees |
-| 🖐️ **Biometric Machines** | ZKTeco / eSSL ADMS push protocol, any number of machines, approval of new devices, a time zone per machine, duplicate-safe punches |
+| 🖐️ **Biometric Machines** | ZKTeco / eSSL ADMS push protocol, any number of machines, approval of new devices, a time zone per machine (Kochi and Dubai on their own clocks), duplicate-safe punches |
 | 🌴 **Leave** | Multi-stage approval, balances that can't be overspent under concurrent requests, half days, holidays, comp-off for holiday work |
 | 📁 **Documents** | India / UAE checklists, HR review with preview, renewals with history, expiry email reminders, private storage or S3 |
 | 💻 **Assets & Exit** | Asset register with photo and invoice (server or S3), one holder at a time with row locks, receipt confirmation, exit clearance that blocks until everything is back, recovery for lost items, leavers paid to their last day and signed out |
