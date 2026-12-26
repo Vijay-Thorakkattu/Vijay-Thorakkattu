@@ -62,34 +62,60 @@ A full **Human Resource Management System** for small and mid-sized companies in
 ![Inertia](https://img.shields.io/badge/Inertia.js-9553E9?style=flat)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-244_passing-2ea44f?style=flat)
+![Tests](https://img.shields.io/badge/tests-389_passing-2ea44f?style=flat)
 
-**▶️ Demo videos**, grouped by module (click a preview to watch):
+**▶️ Demo videos: [watch all 23 in your browser](https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/)**. Click any preview to play it. Each one is a short narrated walkthrough of the real app.
 
 <table>
-<tr><th colspan="3" align="left">🚀 Start here: overview and holidays</th></tr>
+<tr><th colspan="3" align="left">🚀 Start here</th></tr>
 <tr>
-<td align="center" width="33%"><a href="assets/hrms/hrms-walkthrough.mp4"><img src="assets/hrms/walkthrough.gif" alt="HRMS full walkthrough" width="100%"></a><br><b>Full Walkthrough</b><br><sub>Login, roles, employees, biometric punch-in, shifts, India & UAE payslips</sub></td>
-<td align="center" width="33%"><a href="assets/hrms/hrms-holidays-per-office.mp4"><img src="assets/hrms/holidays.gif" alt="Holidays per office" width="100%"></a><br><b>Holidays per Office</b><br><sub>India-only, UAE-only and all-office holidays: each person gets their own office's days off</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#00-introducing-the-hrms"><img src="assets/hrms/00-introducing-the-hrms.jpg" alt="Introducing the HRMS" width="100%"></a><br><b>Introducing the HRMS</b> <sub>(2:42)</sub><br><sub>What the system does, where it is used (office, phone, biometric, field), India and UAE, and which kinds of companies it suits</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#01-welcome"><img src="assets/hrms/01-welcome.jpg" alt="Welcome: a tour of the system" width="100%"></a><br><b>Welcome: a tour of the system</b> <sub>(2:23)</sub><br><sub>The menu, the three roles (Admin, HR, Employee), the dashboard, and what the series covers</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#02-company-setup"><img src="assets/hrms/02-company-setup.jpg" alt="Company setup" width="100%"></a><br><b>Company setup</b> <sub>(3:26)</sub><br><sub>Name, logo and colours, time zone, office hours, grace time, weekends, and choosing India, UAE or both</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#03-your-team"><img src="assets/hrms/03-your-team.jpg" alt="Your team: departments and people" width="100%"></a><br><b>Your team: departments and people</b> <sub>(4:25)</sub><br><sub>Departments and heads, designations, inviting users, the employee profile and custom roles</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#03b-password-help"><img src="assets/hrms/03b-password-help.jpg" alt="Password help" width="100%"></a><br><b>Password help</b> <sub>(1:31)</sub><br><sub>Forgot-password link, HR reset with &quot;choose your own password at next sign-in&quot;, and resending an expired invite</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#04-moving-in-from-excel"><img src="assets/hrms/04-moving-in-from-excel.jpg" alt="Moving in from Excel" width="100%"></a><br><b>Moving in from Excel</b> <sub>(3:31)</sub><br><sub>Importing employees, salaries and leave balances, with a preview and clear error fixing</sub></td>
+</tr>
+<tr><th colspan="3" align="left">⏱️ Daily work: attendance, shifts, biometric, leave</th></tr>
+<tr>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#05-attendance-and-check-in"><img src="assets/hrms/05-attendance-and-check-in.jpg" alt="Attendance and check-in" width="100%"></a><br><b>Attendance and check-in</b> <sub>(4:11)</sub><br><sub>Check-in on computer or phone, office IP and location rules, field staff, and missing punch-outs</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#06-shifts-and-rosters"><img src="assets/hrms/06-shifts-and-rosters.jpg" alt="Shifts and rosters" width="100%"></a><br><b>Shifts and rosters</b> <sub>(3:46)</sub><br><sub>Office hours vs shifts, night shifts, team shifts, rotations, break time and My Schedule</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#07-biometric-machines"><img src="assets/hrms/07-biometric-machines.jpg" alt="Biometric machines" width="100%"></a><br><b>Biometric machines</b> <sub>(3:57)</sub><br><sub>Connecting a punch machine, adding staff, punches becoming attendance, and leavers removed</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#08-holidays-and-leave"><img src="assets/hrms/08-holidays-and-leave.jpg" alt="Holidays and leave" width="100%"></a><br><b>Holidays and leave</b> <sub>(4:36)</sub><br><sub>Holiday calendar per office, leave types, UAE legal leave, apply and approve, balances, comp-off</sub></td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
-<tr><th colspan="3" align="left">⏱️ Attendance, shifts and biometric machines</th></tr>
+<tr><th colspan="3" align="left">💰 Payroll (India and UAE)</th></tr>
 <tr>
-<td align="center" width="33%"><a href="assets/hrms/hrms-biometric-machines.mp4"><img src="assets/hrms/biometric.gif" alt="Biometric punch machines" width="100%"></a><br><b>Biometric Punch Machines</b><br><sub>Connect a ZKTeco / eSSL machine, approve it, link Biometric IDs: punches become attendance. Kochi and Dubai machines on their own clocks</sub></td>
-<td align="center" width="33%"><a href="assets/hrms/hrms-shift-management.mp4"><img src="assets/hrms/shift-management.gif" alt="Shift management" width="100%"></a><br><b>Shift Management</b><br><sub>Create shifts, rotations, team defaults, roster, My Schedule, night shifts and missing punch-out fixes</sub></td>
-<td align="center" width="33%"><a href="assets/hrms/hrms-shifts-and-payroll.mp4"><img src="assets/hrms/shifts.gif" alt="Shifts and payroll" width="100%"></a><br><b>Shifts & Payroll</b><br><sub>Assigning people to shifts, night shifts, rotations, and how shifts affect pay</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#09-payroll-settings"><img src="assets/hrms/09-payroll-settings.jpg" alt="Which payroll settings do I need?" width="100%"></a><br><b>Which payroll settings do I need?</b> <sub>(4:53)</sub><br><sub>PF, ESI, Professional Tax, TDS and Gratuity explained simply, with three example companies</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#09b-pf-wage-basis"><img src="assets/hrms/09b-pf-wage-basis.jpg" alt="PF wage basis" width="100%"></a><br><b>PF wage basis</b> <sub>(1:41)</sub><br><sub>India: the PF wage cap and the three wage-basis choices, with a worked example</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#10-setting-up-salaries"><img src="assets/hrms/10-setting-up-salaries.jpg" alt="Setting up salaries" width="100%"></a><br><b>Setting up salaries</b> <sub>(4:07)</sub><br><sub>Pay structure, bank details, and what each payroll switch does</sub></td>
 </tr>
-<tr><th colspan="3" align="left">🌴 Leave · 📁 Documents · 💻 Assets & Exit</th></tr>
 <tr>
-<td align="center" width="33%"><a href="assets/hrms/hrms-leave-and-approvals.mp4"><img src="assets/hrms/leave.gif" alt="Leave and approvals" width="100%"></a><br><b>Leave & Approvals</b><br><sub>Applying for leave and the department head → HR approval chain</sub></td>
-<td align="center" width="33%"><a href="assets/hrms/hrms-documents.mp4"><img src="assets/hrms/documents.gif" alt="Documents and verification" width="100%"></a><br><b>Documents & Verification</b><br><sub>Employee uploads, HR preview and verify / reject, expiry reminders</sub></td>
-<td align="center" width="33%"><a href="assets/hrms/hrms-assets-and-exit.mp4"><img src="assets/hrms/assets-exit.gif" alt="Assets and exit clearance" width="100%"></a><br><b>Assets & Exit Clearance</b><br><sub>Laptops and phones handed out and confirmed, then collected before anyone leaves: lost items charged, exit locked until all are back</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#11-running-monthly-payroll"><img src="assets/hrms/11-running-monthly-payroll.jpg" alt="Running monthly payroll" width="100%"></a><br><b>Running monthly payroll</b> <sub>(3:55)</sub><br><sub>Draft, check, bonus or recovery, finalise, payslip emails, bank file, mark as paid</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#12-overtime-loans-advances"><img src="assets/hrms/12-overtime-loans-advances.jpg" alt="Overtime, loans and advances" width="100%"></a><br><b>Overtime, loans and advances</b> <sub>(3:19)</sub><br><sub>Overtime pay and salary advances / loans recovered through payroll</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#13-government-files"><img src="assets/hrms/13-government-files.jpg" alt="Government files" width="100%"></a><br><b>Government files</b> <sub>(3:50)</sub><br><sub>India: PF ECR, ESI, TDS statement, PF arrears. UAE: the WPS salary file</sub></td>
 </tr>
-<tr><th colspan="3" align="left">💰 Payroll</th></tr>
+<tr><th colspan="3" align="left">📁 People records, reports and employees</th></tr>
 <tr>
-<td align="center" width="33%"><a href="assets/hrms/hrms-company-payroll-rules.mp4"><img src="assets/hrms/payroll-rules.gif" alt="Company and payroll rules" width="100%"></a><br><b>Company & Payroll Rules</b><br><sub>Company settings, then PF, ESI, tax slabs (India) and GPSSA (UAE) edited from Settings</sub></td>
-<td align="center" width="33%"><a href="assets/hrms/hrms-salary-to-payslip.mp4"><img src="assets/hrms/payslip.gif" alt="Salary to payslip" width="100%"></a><br><b>Salary → Payslip</b><br><sub>Salaries, monthly payroll per country, and the India (PF, PT, loss-of-pay) and UAE (AED) payslips</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#14-documents-and-expiry"><img src="assets/hrms/14-documents-and-expiry.jpg" alt="Documents and expiry reminders" width="100%"></a><br><b>Documents and expiry reminders</b> <sub>(2:58)</sub><br><sub>Document checklists, employee upload, HR verify or reject, expiry emails</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#15-new-joiners-and-leavers"><img src="assets/hrms/15-new-joiners-and-leavers.jpg" alt="New joiners and leavers" width="100%"></a><br><b>New joiners and leavers</b> <sub>(4:04)</sub><br><sub>Onboarding checklist, company assets, exit process and final settlement</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#16-reports-and-dashboard"><img src="assets/hrms/16-reports-and-dashboard.jpg" alt="Reports and the dashboard" width="100%"></a><br><b>Reports and the dashboard</b> <sub>(4:03)</sub><br><sub>All eight reports and every dashboard card</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#17-for-your-employees"><img src="assets/hrms/17-for-your-employees.jpg" alt="For your employees" width="100%"></a><br><b>For your employees</b> <sub>(2:39)</sub><br><sub>What staff see and do: check-in, leave, payslips, documents, assets</sub></td>
 <td width="33%"></td>
+<td width="33%"></td>
+</tr>
+<tr><th colspan="3" align="left">📱 On the phone</th></tr>
+<tr>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#17b-hr-on-your-phone"><img src="assets/hrms/17b-hr-on-your-phone.jpg" alt="HR on your phone" width="100%"></a><br><b>HR on your phone</b> <sub>(1:58)</sub><br><sub>The mobile layout shown in a phone frame: menu, check-in, attendance, leave, payslips, documents</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#00u-introducing-the-hrms-upright"><img src="assets/hrms/00u-introducing-the-hrms-upright.jpg" alt="Introducing the HRMS (upright)" width="100%"></a><br><b>Introducing the HRMS (upright)</b> <sub>(2:43)</sub><br><sub>The intro video in upright format for WhatsApp, Reels and Shorts</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#18-hr-on-your-phone-upright"><img src="assets/hrms/18-hr-on-your-phone-upright.jpg" alt="HR on your phone (upright)" width="100%"></a><br><b>HR on your phone (upright)</b> <sub>(1:57)</sub><br><sub>The phone walkthrough in upright format, made to send to staff</sub></td>
 </tr>
 </table>
 
@@ -108,7 +134,7 @@ A full **Human Resource Management System** for small and mid-sized companies in
 | 🌍 **Two offices** | Holidays per office (India / UAE / all), each person on their own shift's clock |
 | 📊 **Reports** | Attendance register, late & absence, leave balance, salary register with bank sheet, employee master; CSV export; a fixed number of database queries however large the company |
 
-**Engineering focus:** time zones done right (stored in UTC, judged on the shift's own clock), no N+1 queries in reports, leave balances safe under concurrent requests, secure password resets, and **244 automated tests** run on both SQLite and MySQL.
+**Engineering focus:** time zones done right (stored in UTC, judged on the shift's own clock), no N+1 queries in reports, leave balances safe under concurrent requests, secure password resets, and **389 automated tests** run on both SQLite and MySQL.
 
 > 🔒 The source code is in a private repository. Happy to walk through it in an interview; [contact me](https://linkedin.com/in/vijay-t-65300518a).
 
