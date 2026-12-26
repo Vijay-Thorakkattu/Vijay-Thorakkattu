@@ -64,7 +64,7 @@ A full **Human Resource Management System** for small and mid-sized companies in
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-389_passing-2ea44f?style=flat)
 
-**▶️ Demo videos: [watch all 23 in your browser](https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/)**. Click any preview to play it. Each one is a short narrated walkthrough of the real app.
+**▶️ Demo videos: [watch all 23 in your browser](https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/)** · **📘 [How the HRMS works: every module explained](https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/hrms/)**. Click any preview to play it. Each one is a short narrated walkthrough of the real app.
 
 <table>
 <tr><th colspan="3" align="left">🚀 Start here</th></tr>
