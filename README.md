@@ -1,21 +1,20 @@
 <h1 align="center">Hi 👋, I'm Vijay T</h1>
-<h3 align="center">Laravel / PHP Backend Developer | 4.5 Years Experience | Kerala, India</h3>
+<h3 align="center">Laravel Developer | PHP, Laravel, MySQL, PostgreSQL, React, REST APIs | SaaS, CRM, ERP | 4 Years 8 Months | Kerala, India</h3>
 
 <p align="center">
-  <b>🟢 Open to work:</b> <b>Senior Laravel Developer</b> or <b>Forward Deployed Engineer (FDE)</b> roles
+  <b>🟢 Open to work:</b> <b>Senior Laravel Developer</b> roles
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently working at **Getlead Analytics** (Cyberpark, Kozhikode)
-- 🛠️ **4.5 years of experience** building web apps, REST APIs & ERP systems
-- ⚛️ **1 year of experience** with **React.js + Inertia.js** for modern Laravel front-ends
-- 🤖 Working with **Claude AI** (Claude Code) to design, build and test features faster
-- 🌱 Exploring **System Design**
-- 💬 Ask me about **Laravel, PHP, MySQL, REST APIs**
-- 🎯 **Looking for:** a **Senior Laravel Developer** or **Forward Deployed Engineer (FDE)** role: building backend systems and working directly with clients to ship what they need
+- 🔭 Software Engineer at **[Getlead CRM](https://www.getleadcrm.com)** (Cyberpark, Calicut)
+- 🛠️ **4 years 8 months** building SaaS products, ERP modules and REST APIs for business users
+- ⚡ Skilled in query optimisation, integrations and production support; **cut ERP report load time by over 50%**
+- 🧾 Built an **HR and payroll system** in Laravel 12 and React with **448 automated tests**
+- 🤖 AI-assisted development with **Claude, Claude Code, GitHub Copilot** and **Kimi WebBridge** (browser testing)
+- 🎯 **Looking for:** a **Senior Laravel Developer** role
 - 📫 Reach me at **vijayvly8@gmail.com**
 - 🔗 [LinkedIn](https://linkedin.com/in/vijay-t-65300518a)
 
@@ -23,46 +22,41 @@
 
 ### 💼 Work Experience
 
-**Laravel Developer · [Getlead Analytics Pvt Ltd](https://www.getleadcrm.com)** · *May 2026 – Present* · Kerala, India
-<br><sub>Getlead CRM: a live SaaS CRM for sales and marketing teams</sub>
-- Own production support and feature delivery for a multi-client SaaS CRM built on **Laravel, Inertia.js and React**
-- Find the root cause of production incidents in lead ingestion, tasks, **WhatsApp Business API** messaging and campaigns, using logs and **Grafana**
-- Maintain integrations (Interakt, WABIS, inbound lead webhooks) with retry logic and protection against duplicate deliveries
-- Deliver client-requested features end to end: requirements, design, build, review and deployment
+**Software Engineer · [Getlead CRM](https://www.getleadcrm.com)** · *May 2026 – Present* · Cyberpark, Calicut · On-site
+- Deliver client-requested features end to end for a live, multi-client SaaS CRM built with **Laravel and PostgreSQL**
+- Resolve incidents across lead ingestion, tasks, **WhatsApp** messaging and campaigns, including API rate-limit failures
+- Maintain Interakt, WABIS and inbound lead webhook integrations: status callbacks, retries and duplicate-delivery protection
+- Shipped Getlead's official **n8n integration**: a verified community node with a new-lead trigger and lead/note actions, approved through n8n's Creator Portal: [npmjs.com/package/n8n-nodes-getlead](https://www.npmjs.com/package/n8n-nodes-getlead)
+- Launched the **Getlead CRM Zapier app**, live in the App Directory: [zapier.com/apps/getlead-crm/integrations](https://zapier.com/apps/getlead-crm/integrations)
+- Used Claude to write the TypeScript/Node.js integration code; owned API design, live-workflow testing and release
 
-**Software Engineer · Direct Axis Solutions Pvt Ltd** · *May 2025 – May 2026* · UL Cyberpark, Kozhikode
-<br><sub>Acodax ERP, Acodax HRM and AxisPro ERP for UAE clients</sub>
-- Built HRM features: employee management and leave workflows (types, applications, approvals, balances) for multi-company setups
-- Designed dynamic ERP reports with Excel/PDF export and **cut load time by over 50%** through MySQL query and index tuning
-- Owned production support for ERP and HRM modules used by live UAE businesses; built the SmartPro document management system
+**Software Engineer · Direct Axis Solutions Pvt Ltd** · *Sep 2023 – May 2026* · Kozhikode · On-site
+<br><sub>AxisPro ERP, Acodax ERP and HRM (UAE clients)</sub>
+- **Cut report load time by over 50%** on large transaction datasets through MySQL query and index optimisation
+- Built HRM leave and employee workflows, and **SmartPro DMS** to digitise document renewal and processing
+- Integrated ERP modules with third-party applications and APIs, such as accounting software, HR portals and CRM
+- Developed and maintained custom reports, forms and dashboards using built-in ERP tools and SQL queries
+- Owned production support for ERP and HRM modules used by live UAE businesses: triage, reproduction, fix and release
+- Configured, customised and implemented AxisPro ERP modules across Finance, HR, Inventory and Project Management
+- Worked with client departments to analyse business processes and translate them into ERP functionality
+- Managed data migration and backups, and provided end-user training, technical support and documentation
 
-**Associate Laravel Developer · Toolyt** · *Jul 2024 – Mar 2025* · Bengaluru
-<br><sub>Sales enablement SaaS</sub>
-- Built **DALE** ([getdale.com](https://getdale.com)) from scratch as the only backend developer: a **multi-tenant SaaS** on Stancl Tenancy
-- Maintained REST APIs for pipeline management and activity tracking across web and mobile
-
-**Laravel Developer · Aventus Informatics** · *Sep 2023 – Jun 2024* · Infopark, Koratty
-<br><sub>Xcruit.com recruitment platform</sub>
-- Built job posting, CV parsing (JSON/XML) and bulk candidate management for thousands of active users
-- **Reduced reported bugs by over 30%** through systematic QA and query optimisation
-
-**PHP Laravel Developer · Proventtus Global Services** · *May 2022 – Aug 2023* · Kochi
-<br><sub>Sabka job portal and Chessmii tournament platform</sub>
-- Owned Sabka's Empanelled Employer module end to end, with **Sanctum** role-based access for employers and candidates
-- Built tournament registration, wallet and transaction handling for Chessmii
+**Laravel Developer · Proventtus Global Services Private Limited** · *May 2022 – Aug 2023* · Kochi, Kerala · Remote
+- Built Laravel APIs and admin features for the **Sabka** job portal and the **Chessmii** tournament platform
+- Worked with mobile applications and CSS
 
 ---
 
 ### 🎬 Featured Project: HRMS (HR & Payroll System)
 
-A full **Human Resource Management System** for small and mid-sized companies in **India 🇮🇳** and the **UAE 🇦🇪**, built end to end by me: employees, attendance, shifts, biometric punch machines, leave approvals, payroll and reports.
+A full **Human Resource Management System** for small and mid-sized companies in **India 🇮🇳** and the **UAE 🇦🇪**, built end to end by me with **26 role-based menu areas** for Admin, HR and employees: employees, attendance, shifts, biometric punch machines, leave approvals, payroll and reports.
 
 ![Laravel](https://img.shields.io/badge/Laravel_12-FF2D20?style=flat&logo=laravel&logoColor=white)
 ![React](https://img.shields.io/badge/React_18-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Inertia](https://img.shields.io/badge/Inertia.js-9553E9?style=flat)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-389_passing-2ea44f?style=flat)
+![Tests](https://img.shields.io/badge/tests-448_passing-2ea44f?style=flat)
 
 **▶️ Demo videos: [watch all 23 in your browser](https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/)** · **📘 [How the HRMS works: every module explained](https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/hrms/)**. Click any preview to play it. Each one is a short narrated walkthrough of the real app.
 
@@ -134,7 +128,7 @@ A full **Human Resource Management System** for small and mid-sized companies in
 | 🌍 **Two offices** | Holidays per office (India / UAE / all), each person on their own shift's clock |
 | 📊 **Reports** | Attendance register, late & absence, leave balance, salary register with bank sheet, employee master; CSV export; a fixed number of database queries however large the company |
 
-**Engineering focus:** time zones done right (stored in UTC, judged on the shift's own clock), no N+1 queries in reports, leave balances safe under concurrent requests, secure password resets, and **389 automated tests** run on both SQLite and MySQL.
+**Engineering focus:** time zones done right (stored in UTC, judged on the shift's own clock), no N+1 queries in reports, leave balances safe under concurrent requests, secure password resets, and **448 automated PHPUnit tests**, nearly all end-to-end feature tests, run on both SQLite and MySQL.
 
 > 🔒 The source code is in a private repository. Happy to walk through it in an interview; [contact me](https://linkedin.com/in/vijay-t-65300518a).
 
@@ -145,14 +139,17 @@ A full **Human Resource Management System** for small and mid-sized companies in
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white)
 ![Claude AI](https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
@@ -161,11 +158,11 @@ A full **Human Resource Management System** for small and mid-sized companies in
 
 ### 🚀 What I Build
 
-- 🏢 **ERP Systems** — Cloud-based platforms for business automation
-- 🔌 **REST APIs** — Scalable backend APIs for web & mobile apps
-- 🛒 **E-commerce** — Product, order & payment management systems
-- 👥 **Recruitment Platforms** — Job portals with CV parsing & candidate tracking
-- 📄 **Document Management** — Digital workflows for document processing
+- 📇 **SaaS CRM** — Lead ingestion, tasks, WhatsApp messaging and campaigns
+- 🏢 **ERP & HRM** — Finance, HR, inventory and project modules for UAE businesses
+- 💰 **HR & Payroll** — India (PF, ESI, PT, TDS) and UAE (GPSSA), with ECR, ESI and WPS files
+- 🔌 **REST APIs & Integrations** — Webhooks, n8n, Zapier and the WhatsApp Business API
+- 📄 **Document Management** — Digital workflows for document renewal and processing
 
 ---
 
