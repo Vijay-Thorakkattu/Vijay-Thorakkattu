@@ -130,8 +130,6 @@ A full **Human Resource Management System** for small and mid-sized companies in
 
 **Engineering focus:** time zones done right (stored in UTC, judged on the shift's own clock), no N+1 queries in reports, leave balances safe under concurrent requests, secure password resets, and **448 automated PHPUnit tests**, nearly all end-to-end feature tests, run on both SQLite and MySQL.
 
-> 🔒 The source code is in a private repository. Happy to walk through it in an interview; [contact me](https://linkedin.com/in/vijay-t-65300518a).
-
 ---
 
 ### 🛠️ Tech Stack
