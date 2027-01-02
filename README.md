@@ -58,7 +58,7 @@ A full **Human Resource Management System** for small and mid-sized companies in
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-448_passing-2ea44f?style=flat)
 
-**▶️ Demo videos: [watch all 23 in your browser](https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/)** · **📘 [How the HRMS works: every module explained](https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/hrms/)**. Click any preview to play it. Each one is a short narrated walkthrough of the real app.
+**▶️ Demo videos: [watch all 25 in your browser](https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/)** · **📘 [How the HRMS works: every module explained](https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/hrms/)**. Click any preview to play it. Each one is a short narrated walkthrough of the real app.
 
 <table>
 <tr><th colspan="3" align="left">🚀 Start here</th></tr>
@@ -102,6 +102,12 @@ A full **Human Resource Management System** for small and mid-sized companies in
 </tr>
 <tr>
 <td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#17-for-your-employees"><img src="assets/hrms/17-for-your-employees.jpg" alt="For your employees" width="100%"></a><br><b>For your employees</b> <sub>(2:39)</sub><br><sub>What staff see and do: check-in, leave, payslips, documents, assets</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+<tr><th colspan="3" align="left">🤖 HR assistant</th></tr>
+<tr>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#19-hr-assistant"><img src="assets/hrms/19-hr-assistant.jpg" alt="Ask the HR assistant" width="100%"></a><br><b>Ask the HR assistant</b> <sub>(1:57)</sub><br><sub>A chat box where staff ask about their own leave, attendance, payslips and holidays; each person sees only what their role allows</sub></td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
