@@ -12,7 +12,7 @@
 - 🔭 Software Engineer at **[Getlead CRM](https://www.getleadcrm.com)** (Cyberpark, Calicut)
 - 🛠️ **4 years 8 months** building SaaS products, ERP modules and REST APIs for business users
 - ⚡ Skilled in query optimisation, integrations and production support; **cut ERP report load time by over 50%**
-- 🧾 Built an **HR and payroll system** in Laravel 12 and React with **448 automated tests**
+- 🧾 Built an **HR and payroll system** in Laravel 12 and React with **482 automated tests**
 - 🤖 AI-assisted development with **Claude, Claude Code, GitHub Copilot** and **Kimi WebBridge** (browser testing)
 - 🎯 **Looking for:** a **Senior Laravel Developer** role
 - 📫 Reach me at **vijayvly8@gmail.com**
@@ -56,7 +56,7 @@ A full **Human Resource Management System** for small and mid-sized companies in
 ![Inertia](https://img.shields.io/badge/Inertia.js-9553E9?style=flat)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-448_passing-2ea44f?style=flat)
+![Tests](https://img.shields.io/badge/tests-482_passing-2ea44f?style=flat)
 
 **▶️ Demo videos: [watch all 25 in your browser](https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/)** · **📘 [How the HRMS works: every module explained](https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/hrms/)**. Click any preview to play it. Each one is a short narrated walkthrough of the real app.
 
@@ -64,13 +64,18 @@ A full **Human Resource Management System** for small and mid-sized companies in
 <tr><th colspan="3" align="left">🚀 Start here</th></tr>
 <tr>
 <td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#00-introducing-the-hrms"><img src="assets/hrms/00-introducing-the-hrms.jpg" alt="Introducing the HRMS" width="100%"></a><br><b>Introducing the HRMS</b> <sub>(2:42)</sub><br><sub>What the system does, where it is used (office, phone, biometric, field), India and UAE, and which kinds of companies it suits</sub></td>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#00w-full-walkthrough"><img src="assets/hrms/00w-full-walkthrough.jpg" alt="Full walkthrough: every main module" width="100%"></a><br><b>Full walkthrough: every main module</b> <sub>(5:19)</sub><br><sub>One video from sign-in to payslip: setup, people, attendance, leave, payroll for India and the UAE, documents, exits, reports and the employee view</sub></td>
 <td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#01-welcome"><img src="assets/hrms/01-welcome.jpg" alt="Welcome: a tour of the system" width="100%"></a><br><b>Welcome: a tour of the system</b> <sub>(2:23)</sub><br><sub>The menu, the three roles (Admin, HR, Employee), the dashboard, and what the series covers</sub></td>
-<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#02-company-setup"><img src="assets/hrms/02-company-setup.jpg" alt="Company setup" width="100%"></a><br><b>Company setup</b> <sub>(3:26)</sub><br><sub>Name, logo and colours, time zone, office hours, grace time, weekends, and choosing India, UAE or both</sub></td>
 </tr>
 <tr>
+<td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#02-company-setup"><img src="assets/hrms/02-company-setup.jpg" alt="Company setup" width="100%"></a><br><b>Company setup</b> <sub>(3:26)</sub><br><sub>Name, logo and colours, time zone, office hours, grace time, weekends, and choosing India, UAE or both</sub></td>
 <td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#03-your-team"><img src="assets/hrms/03-your-team.jpg" alt="Your team: departments and people" width="100%"></a><br><b>Your team: departments and people</b> <sub>(4:25)</sub><br><sub>Departments and heads, designations, inviting users, the employee profile and custom roles</sub></td>
 <td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#03b-password-help"><img src="assets/hrms/03b-password-help.jpg" alt="Password help" width="100%"></a><br><b>Password help</b> <sub>(1:31)</sub><br><sub>Forgot-password link, HR reset with &quot;choose your own password at next sign-in&quot;, and resending an expired invite</sub></td>
+</tr>
+<tr>
 <td align="center" width="33%"><a href="https://vijay-thorakkattu.github.io/Vijay-Thorakkattu/#04-moving-in-from-excel"><img src="assets/hrms/04-moving-in-from-excel.jpg" alt="Moving in from Excel" width="100%"></a><br><b>Moving in from Excel</b> <sub>(3:31)</sub><br><sub>Importing employees, salaries and leave balances, with a preview and clear error fixing</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 <tr><th colspan="3" align="left">⏱️ Daily work: attendance, shifts, biometric, leave</th></tr>
 <tr>
@@ -134,7 +139,7 @@ A full **Human Resource Management System** for small and mid-sized companies in
 | 🌍 **Two offices** | Holidays per office (India / UAE / all), each person on their own shift's clock |
 | 📊 **Reports** | Attendance register, late & absence, leave balance, salary register with bank sheet, employee master; CSV export; a fixed number of database queries however large the company |
 
-**Engineering focus:** time zones done right (stored in UTC, judged on the shift's own clock), no N+1 queries in reports, leave balances safe under concurrent requests, secure password resets, and **448 automated PHPUnit tests**, nearly all end-to-end feature tests, run on both SQLite and MySQL.
+**Engineering focus:** time zones done right (stored in UTC, judged on the shift's own clock), no N+1 queries in reports, leave balances safe under concurrent requests, secure password resets, and **482 automated PHPUnit tests**, nearly all end-to-end feature tests, run on both SQLite and MySQL.
 
 ---
 
